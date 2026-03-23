@@ -1,0 +1,8 @@
+node_modules/
+frontend/ecommerce-frontend/node_modules/
+target/
+*.log
+.metadata/
+.classpath
+.project
+.settings/
